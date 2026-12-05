@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Gonçalo Dião, full-stack developer">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <clipPath id="card"><rect width="1200" height="320" rx="24"/></clipPath>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ffffff" fill-opacity=".07"/>
+    </pattern>
+  </defs>
+  <style>
+    .glow-a { animation: drift-a 14s ease-in-out infinite alternate; }
+    .glow-b { animation: drift-b 17s ease-in-out infinite alternate; }
+    .rise { animation: rise 1s cubic-bezier(.2, .7, .2, 1) both; }
+    .d1 { animation-delay: .1s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .6s; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes drift-a { to { transform: translate(140px, 40px); } }
+    @keyframes drift-b { to { transform: translate(-160px, -30px); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    .mono text { font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="#0d0f14"/>
+    <g filter="url(#blur)">
+      <circle class="glow-a" cx="860" cy="70" r="170" fill="#6366f1" fill-opacity=".55"/>
+      <circle class="glow-b" cx="1100" cy="290" r="150" fill="#ec4899" fill-opacity=".45"/>
+    </g>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+
+    <g class="rise d1">
+      <text x="72" y="104" fill="#9aa3b2" font-size="17" font-weight="700" letter-spacing="3.5">HI, I'M</text>
+    </g>
+    <g class="rise d2">
+      <text x="68" y="176" fill="#ffffff" font-size="68" font-weight="800" letter-spacing="-2">Gonçalo Dião</text>
+    </g>
+    <g class="rise d3">
+      <text x="72" y="226" fill="url(#accent)" font-size="32" font-weight="700" letter-spacing="-.5">Full-stack developer<tspan class="cursor" fill="#f472b6">_</tspan></text>
+      <text x="72" y="268" fill="#9aa3b2" font-size="18">Websites · Web applications · Custom software for businesses</text>
+    </g>
+
+    <g class="rise d3 mono" font-size="15">
+      <rect x="820" y="92" width="300" height="172" rx="14" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>
+      <circle cx="844" cy="114" r="5" fill="#ff5f57"/><circle cx="862" cy="114" r="5" fill="#febc2e"/><circle cx="880" cy="114" r="5" fill="#28c840"/>
+      <text x="844" y="152" fill="#818cf8">const <tspan fill="#ffffff">stack</tspan> <tspan fill="#9aa3b2">= {</tspan></text>
+      <text x="862" y="176" fill="#9aa3b2">web: <tspan fill="#f9a8d4">"React · TS"</tspan>,</text>
+      <text x="862" y="200" fill="#9aa3b2">api: <tspan fill="#f9a8d4">"Spring Boot"</tspan>,</text>
+      <text x="862" y="224" fill="#9aa3b2">mobile: <tspan fill="#f9a8d4">"Flutter"</tspan>,</text>
+      <text x="844" y="248" fill="#9aa3b2">};</text>
+    </g>
+  </g>
+</svg>
